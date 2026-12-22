@@ -1,11 +1,10 @@
-pipeline {
+pipeline{
     agent any
-
     stages {
-        stage('Run Python') {
+        stage("Run python"){
             steps {
-                bat '"C:\\Users\\User\\AppData\\Local\\Python\\bin\\python.exe" first.py'
-            }
+            bat 'python first.py'
         }
     }
+}
 }
