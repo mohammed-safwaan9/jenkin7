@@ -1,12 +1,12 @@
-pipeline{
-  agent any{
-    stages{
-      stage('Run python'){
-        steps{
-          bat 'python first.py'
+
+pipeline {
+    agent any
+
+    stages {
+        stage('Run Python') {
+            steps {
+                bat 'python first.py'
+            }
         }
-      }
     }
-  }
 }
-      
